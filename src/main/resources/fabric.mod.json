@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "vespera",
+  "version": "${version}",
+  "name": "Vespera Client",
+  "description": "Fioletowy galaktyczny klient: GUI pod Right Shift, HUD, Target HUD, Swing i wiecej.",
+  "authors": ["Vespera"],
+  "license": "MIT",
+  "icon": "assets/vespera/textures/gui/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.vespera.VesperaClient"]
+  },
+  "mixins": ["vespera.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

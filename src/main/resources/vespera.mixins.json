@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "pl.vespera.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayerEntityMixin",
+    "ClientWorldMixin",
+    "HeldItemRendererMixin",
+    "LivingEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 0 }
+}
